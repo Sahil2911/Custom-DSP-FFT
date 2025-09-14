@@ -1,0 +1,14 @@
+{
+  "name": "Vibration DSP Block",
+  "author": "Your Name",
+  "version": "0.0.1",
+  "description": "Custom DSP block for vibration spectral features",
+  "input": {
+    "type": "fft_spectrum",
+    "channels": 3
+  },
+  "output": {
+    "type": "vector",
+    "channels": 8
+  }
+}
